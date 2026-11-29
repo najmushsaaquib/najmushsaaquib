@@ -1,6 +1,6 @@
 // Draws img/banner.png, the header of the GitHub profile README (1600×440), in the portfolio's
 // look (#174, variant J): ported from najmushsaaquib.com/scripts/generate-og.mjs, its link-preview
-// card. Same palette, Geist + Geist Mono, the ruled frame with + ticks, the tide glow, the faded
+// card. Same palette, Geist + Geist Mono, the ruled frame with + ticks, the mint glow, the faded
 // wordmark, and the site's mark (the lit N) drawn from the same grid as the header
 // (najmushsaaquib.com/lib/logo.ts). No photo: GitHub shows it beside.
 //
@@ -27,11 +27,11 @@ const TOP = 72; // the nav row's rule
 const BOTTOM = 336; // the meta row's rule
 const BG = '#0a0a0b';
 const INK = '#ededea';
-const MUTED = '#a3a39f';
-const FAINT = '#8a8a86';
+const MUTED = '#9e9e9a';
+const FAINT = '#7e7e7b';
 const LINE = 'rgb(237,237,234)';
-const TIDE = '#68d0e8'; // --accent
-const MARK = '#80d5e8'; // the header mark's fill: --accent mixed 82% with --ink
+const TIDE = '#86e3d2'; // --accent (mint)
+const MARK = '#98e5d6'; // the header mark's fill: --accent mixed 82% with --ink
 const fonts = ['Geist-Regular.ttf', 'Geist-SemiBold.ttf', 'GeistMono-Regular.ttf'].map((f) =>
   path.join(portfolio, 'scripts/fonts', f),
 );
