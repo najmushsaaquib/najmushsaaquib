@@ -41,7 +41,7 @@ through the gateway first.
 
 - [What an API gateway does to one request](https://najmushsaaquib.com/blog/what-an-api-gateway-does-to-one-request), a Note, with [the code behind it](https://github.com/najmushsaaquib/playground).
 - [Chapter notes](https://najmushsaaquib.com/bookshelf/designing-data-intensive-applications) on *Designing Data-Intensive Applications*, one chapter at a time.
-- [A calmer, phone-first redesign](https://github.com/najmushsaaquib/corniche-beach-resort) of a small beach resort's site.
+- [A calmer, phone-first redesign](https://resort.najmushsaaquib.com) of a small beach resort's site.
 
 ## 🌱 Built at Saaquib Labs
 
