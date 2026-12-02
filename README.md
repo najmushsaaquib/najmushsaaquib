@@ -37,6 +37,12 @@ through the gateway first.
 - Kafka pipelines that moved work off the request path; API response times fell 60%.
 - One API for SMS, WhatsApp and email, so support sees the whole conversation.
 
+## ✍️ Lately
+
+- [What an API gateway does to one request](https://najmushsaaquib.com/blog/what-an-api-gateway-does-to-one-request), a Note, with [the code behind it](https://github.com/najmushsaaquib/playground).
+- [Chapter notes](https://najmushsaaquib.com/bookshelf/designing-data-intensive-applications) on *Designing Data-Intensive Applications*, one chapter at a time.
+- [A calmer, phone-first redesign](https://github.com/najmushsaaquib/corniche-beach-resort) of a small beach resort's site.
+
 ## 🌱 Built at Saaquib Labs
 
 What the studio has shipped so far. All of it lives at [saaquiblabs.com/work](https://saaquiblabs.com/work).
