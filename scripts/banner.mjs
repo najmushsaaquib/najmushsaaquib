@@ -1,4 +1,4 @@
-// Draws img/banner.png, the header of the GitHub profile README (1600×320), in the portfolio's
+// Draws img/banner.png, the header of the GitHub profile README (1600×440), in the portfolio's
 // look (#174, variant J): ported from najmushsaaquib.com/scripts/generate-og.mjs, its link-preview
 // card. Same palette, Geist + Geist Mono, the ruled frame with + ticks, the mint glow, the faded
 // wordmark, and the site's mark (the lit N) drawn from the same grid as the header
@@ -21,9 +21,10 @@ const { Resvg } = require('@resvg/resvg-js');
 const { logoCells, LOGO_CELL, LOGO_CELL_RADIUS } = await import(path.join(portfolio, 'lib/logo.ts'));
 
 const W = 1600;
-const H = 320;
+const H = 440;
 const FX = 96; // frame inset, left and right
 const TOP = 72; // the nav row's rule
+const BOTTOM = 336; // the meta row's rule
 const BG = '#0a0a0b';
 const INK = '#ededea';
 const MUTED = '#9e9e9a';
@@ -47,6 +48,13 @@ const mark = logoCells()
   )
   .join('');
 
+const meta = [
+  ['based in', 'Bangalore, India'],
+  ['building', 'The gateway every API call passes through'],
+  ['after hours', 'Saaquib Labs'],
+];
+const metaX = [FX + 56, FX + 400, FX + 1000];
+
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <defs>
     <radialGradient id="glow" cx="0.5" cy="0" r="0.6">
@@ -67,11 +75,12 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <text x="${W - FX - 20}" y="${H + 64}" text-anchor="end" font-family="Geist" font-weight="600"
         font-size="250" letter-spacing="-17" fill="url(#word)">saaquib</text>
 
-  <!-- the ruled frame: two verticals, one rule, + where they meet -->
+  <!-- the ruled frame: two verticals, two rules, + where they meet -->
   <rect x="${FX}" y="0" width="1" height="${H}" fill="${LINE}" fill-opacity="0.09"/>
   <rect x="${W - FX}" y="0" width="1" height="${H}" fill="${LINE}" fill-opacity="0.09"/>
   <rect x="0" y="${TOP}" width="${W}" height="1" fill="${LINE}" fill-opacity="0.09"/>
-  ${tick(FX, TOP)}${tick(W - FX, TOP)}
+  <rect x="0" y="${BOTTOM}" width="${W}" height="1" fill="${LINE}" fill-opacity="0.09"/>
+  ${tick(FX, TOP)}${tick(W - FX, TOP)}${tick(FX, BOTTOM)}${tick(W - FX, BOTTOM)}
 
   <!-- nav row: the mark and the name, the domain on the right -->
   <g transform="translate(${FX + 32} ${TOP / 2 - 15}) scale(${MARK_SCALE})">${mark}</g>
@@ -79,10 +88,18 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <text x="${W - FX - 32}" y="${TOP / 2 + 6}" text-anchor="end" font-family="Geist Mono" font-size="17" fill="${FAINT}">najmushsaaquib.com</text>
 
   <!-- hero -->
-  <text x="${FX + 52}" y="200" font-family="Geist" font-weight="600" font-size="92"
+  <text x="${FX + 52}" y="196" font-family="Geist" font-weight="600" font-size="92"
         letter-spacing="-4.4" fill="${INK}">Najmush Saaquib</text>
-  <text x="${FX + 56}" y="256" font-family="Geist" font-size="31" fill="${MUTED}">Software engineer</text>
+  <text x="${FX + 56}" y="252" font-family="Geist" font-size="31" fill="${INK}">Backend engineer</text>
+  <text x="${FX + 56}" y="294" font-family="Geist Mono" font-size="21" fill="${MUTED}">SDE II, API gateway · Capillary Technologies</text>
 
+  <!-- meta row -->
+  ${meta
+    .map(
+      ([k, v], i) => `<text x="${metaX[i]}" y="${BOTTOM + 44}" font-family="Geist Mono" font-size="17" fill="${FAINT}">${k}</text>
+  <text x="${metaX[i]}" y="${BOTTOM + 74}" font-family="Geist" font-size="21" fill="${INK}">${v}</text>`,
+    )
+    .join('\n  ')}
 </svg>`;
 
 const png = new Resvg(svg, { font: { fontFiles: fonts, loadSystemFonts: false } }).render().asPng();
