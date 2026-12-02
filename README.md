@@ -10,35 +10,32 @@
   <a href="https://x.com/najmushsaaquib"><img src="https://img.shields.io/badge/X-%40najmushsaaquib-000000?logo=x" alt="X"></a>
 </p>
 
-Hi, I'm Najmush. I'm a backend engineer with four years of Java microservices and event-driven
-systems behind me. I'm a **Software Development Engineer II at Capillary Technologies**, working
-on the **API gateway**: the front door of Capillary's platform, which every API call passes
-through before it reaches anything else.
+Hi, I'm Najmush. I work on the **API gateway at Capillary Technologies**, the front door that every
+API call into the platform passes through before it reaches anything else.
 
-After hours I run **[Saaquib Labs](https://saaquiblabs.com)**, a small studio where I build careful
-software for the communities big platforms overlook. I'm also studying for a B.Sc in Data Science
-and Applications at **IIT Madras**.
+My first line of production code was a bug fix at NoBroker in 2022, the month I finished a
+bootcamp at Masai. Four years of Java since then: billing systems, real-time APIs and event
+pipelines. These days, after work, I'm studying for my BS at **IIT Madras**.
 
 ## 🛠️ At work
 
-**Now · Capillary Technologies** <sub>(Jan 2026 – present)</sub>
+**Capillary Technologies** · SDE II <sub>(Jan 2026 – present)</sub>
 
-Capillary runs loyalty and customer programs for 400+ brands in 30+ countries. Every request into
-that platform, from a brand's app, a store's till or a partner's system, goes through the gateway
-first.
+Capillary runs loyalty programs for 400+ brands in 30+ countries, and every request into it goes
+through the gateway first.
 
-- **Checked at the door**: every client and every token, verified once, before anything else runs.
-- **Fair under load**: rate limits that keep one busy brand from slowing everyone else down.
-- **To the right place**: each call routed to the right service and the right version of the API.
-- **Before the gateway, Platform and Infra**: AWS infrastructure, service performance and distributed-system reliability. Took ownership of FT Extensions, a critical platform service only one architect knew, mapped it end to end and proposed an automated test suite for it.
+- **Authentication**: every client and token verified once, before anything else runs.
+- **Rate limits**: so one busy brand doesn't slow everyone else down.
+- **Routing**: each call to the right service and the right version of the API.
+- Before the gateway, on Platform and Infra, I took over FT Extensions, a critical service only one
+  architect knew, and mapped it end to end.
 
-**Before · NoBroker Technologies** <sub>(Jul 2022 – Jan 2026, Senior SDE from 2025)</sub>
+**NoBroker** · Software Engineer → SDE II <sub>(Jul 2022 – Jan 2026)</sub>
 
-- **Built a B2B subscription system end to end**: billing, scheduling and partner allocation for a new enterprise line of business. ₹48L+ in new revenue.
-- **Designed Redis-backed real-time APIs** behind the public homepage, for 100K+ daily users. Lower latency, and view-to-click doubled.
-- **Built event-driven Kafka pipelines** that moved real-time work off the request path and cut API response times by 60%.
-- **Led the "My Bookings" revamp**, bringing bookings, cancellations, rescheduling, refunds and subscriptions into one system.
-- **Put SMS, WhatsApp and email behind one API**, so support sees the whole conversation.
+- Built a B2B subscription and billing system end to end for a new enterprise line: ₹48L+ in new revenue.
+- Redis-backed APIs behind the homepage for 100K+ daily users; view-to-click doubled.
+- Kafka pipelines that moved work off the request path; API response times fell 60%.
+- One API for SMS, WhatsApp and email, so support sees the whole conversation.
 
 ## 🌱 Built at Saaquib Labs
 
@@ -72,7 +69,7 @@ What the studio has shipped so far. All of it lives at [saaquiblabs.com/work](ht
 ## 🧰 Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,mysql,mongodb,elasticsearch,nodejs,ts,js,aws,docker,kubernetes,jenkins&perline=14" height="40" alt="Java, Spring Boot, Kafka, Redis, MySQL, MongoDB, Elasticsearch, Node.js, TypeScript, JavaScript, AWS, Docker, Kubernetes, Jenkins">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,hibernate,aws,kafka,redis,elasticsearch,mongodb,docker,kubernetes,ts,js,py&perline=14" height="40" alt="Java, Spring Boot, MySQL, Hibernate, AWS, Kafka, Redis, Elasticsearch, MongoDB, Docker, Kubernetes, TypeScript, JavaScript, Python">
 </p>
 
 > I like systems that are simple, observable, and hard to break.
